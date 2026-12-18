@@ -1,3 +1,5 @@
+<img src="./assets/banner.png" width="100%" alt="">
+
 ## reqon
 
 I make [Utilities](https://utilities.best), a Discord bot, and the website that goes with it. I mostly write TypeScript and Rust, and sometimes make things on Roblox.
