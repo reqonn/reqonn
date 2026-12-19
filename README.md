@@ -1,14 +1,12 @@
-![reqon](./assets/graphite.svg)
+![reqon](./assets/reqon.svg)
 
 I write mostly **TypeScript** and build tools for Discord and Roblox.
 
 ### Projects & contributions
 
-**[Utilities](https://utilities.best)** · Discord bot<br>
-I develop the bot and the dashboard where server admins manage it.
+**[Utilities](https://utilities.best)** · I develop the Discord bot and its web dashboard.
 
-**[RoUtility](https://github.com/insane/routility-extension/commits?author=reqonn)** · Browser extension<br>
-I added precise timestamps to Roblox friend cards and fixed a bug that made the chat window jump during updates.
+**[RoUtility](https://github.com/insane/routility-extension)** · I contribute to this browser extension for Roblox traders.
 
 ### Development stack
 
