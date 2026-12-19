@@ -4,9 +4,8 @@ I write mostly **TypeScript** and build tools for Discord and Roblox.
 
 ### Projects & contributions
 
-<a href="https://utilities.best"><img src="./assets/utilities-mark.svg" width="24" align="absmiddle" alt=""> <strong>Utilities</strong></a> · Owner
-
-<a href="https://github.com/insane/routility-extension"><img src="./assets/ro-mark.png" width="24" align="absmiddle" alt=""> <strong>RoUtility</strong></a> · Contributor
+<a href="https://utilities.best"><img src="./assets/Utilities-panel.svg" width="300" alt="Utilities - Owner"></a>
+<a href="https://github.com/insane/routility-extension"><img src="./assets/RoUtility-panel.svg" width="300" alt="RoUtility - Contributor"></a>
 
 ### Development stack
 
