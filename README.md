@@ -2,7 +2,7 @@
 
 ### Hey, I'm reqon
 
-I'm the developer behind [**Utilities**](https://utilities.best), a Discord bot. I build both the bot and its web dashboard.
+I build the [**Utilities**](https://utilities.best) Discord bot and its web dashboard.
 
 ### Development stack
 
