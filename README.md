@@ -1,11 +1,12 @@
-![reqon](./assets/reqon.svg)
+![reqon](./assets/manga-strip.svg)
 
 I write mostly **TypeScript** and build tools for Discord and Roblox.
 
 ### Projects & contributions
 
-<a href="https://utilities.best"><img width="49%" src="./assets/Utilities.svg" alt="Utilities ? Owner"></a>
-<a href="https://github.com/insane/routility-extension"><img width="49%" src="./assets/RoUtility.svg" alt="RoUtility ? Contributor"></a>
+<a href="https://utilities.best"><img src="./assets/utilities-mark.svg" width="24" align="absmiddle" alt=""> <strong>Utilities</strong></a> · Owner
+
+<a href="https://github.com/insane/routility-extension"><img src="./assets/ro-mark.png" width="24" align="absmiddle" alt=""> <strong>RoUtility</strong></a> · Contributor
 
 ### Development stack
 
