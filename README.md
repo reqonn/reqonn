@@ -4,9 +4,8 @@ I write mostly **TypeScript** and build tools for Discord and Roblox.
 
 ### Projects & contributions
 
-**[Utilities](https://utilities.best)** · I develop the Discord bot and its web dashboard.
-
-**[RoUtility](https://github.com/insane/routility-extension)** · I contribute to this browser extension for Roblox traders.
+<a href="https://utilities.best"><img width="49%" src="./assets/Utilities.svg" alt="Utilities ? Owner"></a>
+<a href="https://github.com/insane/routility-extension"><img width="49%" src="./assets/RoUtility.svg" alt="RoUtility ? Contributor"></a>
 
 ### Development stack
 
