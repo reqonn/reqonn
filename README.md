@@ -1,6 +1,12 @@
+![reqon — a moonlit mountain lake at dusk](./assets/dusk.svg)
+
 ### Hey, I'm reqon
 
-I work on [Utilities](https://utilities.best), a Discord bot with its own web dashboard.
+I'm the developer behind [**Utilities**](https://utilities.best), a Discord bot. I build both the bot and its web dashboard.
+
+### Development stack
+
+I write most of my code in **Rust** and **TypeScript**.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
