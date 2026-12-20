@@ -2,6 +2,14 @@
 
 I write mostly **TypeScript** and build tools for Discord and Roblox.
 
+### Rewind
+
+<a href="https://github.com/reqonn/Rewind"><img src="./assets/rewind.svg" width="100%" alt="Rewind: clip your games, cut them, share them"></a>
+
+A fast game clipping app for Windows, written in **Rust**. Press one key to save what just happened, cut it in the built-in editor and share it. No account, no ads, no uploads.
+
+**[Download](https://github.com/reqonn/Rewind/releases/latest)** · **[Source code](https://github.com/reqonn/Rewind)**
+
 ### Projects & contributions
 
 <a href="https://utilities.best"><img src="./assets/Utilities-brand.svg" width="335" alt="Utilities - Discord bot (Owner)"></a>
