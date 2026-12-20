@@ -1,4 +1,4 @@
-I'm reqon and i mainly just like developing personal projects i personally use, i write mostly in **TypeScript** and build tools for Discord and Roblox.
+Hi, I'm reqon and I mainly like developing and creating projects that I personally use, I am most experienced in **TypeScript** and build tools for Discord and Roblox.
 
 ### Rewind
 
