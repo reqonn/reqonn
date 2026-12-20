@@ -6,11 +6,19 @@ I made **Rewind**, and I build tools for Discord and Roblox, mostly in **TypeScr
 
 <a href="https://github.com/reqonn/Rewind"><img src="./assets/rewind.svg" width="100%" alt="Rewind: clip your games, cut them, share them"></a>
 
-I'm the creator of **Rewind**, a free game clipping app for Windows. Something great just happened in your game? Press one key and it's saved. Trim it, put clips together in the video editor, and send it to your friends.
+<p align="center">
+  <b>Never lose a great moment again.</b><br>
+  Rewind is the free game clipper I created for Windows. Save your best plays with one key,<br>
+  edit them in a real video editor and share them with your friends.
+</p>
 
-It's fast, it's written in Rust, and everything stays on your own PC: no account, no ads, no uploads.
+<p align="center">
+  <sub>Fast and lightweight&nbsp; · &nbsp;No account&nbsp; · &nbsp;No ads&nbsp; · &nbsp;Open source</sub>
+</p>
 
-<a href="https://github.com/reqonn/Rewind/releases/latest"><img src="./assets/rewind-download.svg" height="46" alt="Download for Windows"></a>&nbsp;&nbsp;<a href="https://github.com/reqonn/Rewind"><img src="./assets/rewind-source.svg" height="46" alt="Source code"></a>
+<p align="center">
+  <a href="https://github.com/reqonn/Rewind/releases/latest"><img src="./assets/rewind-download.svg" height="46" alt="Download for Windows"></a>&nbsp;&nbsp;<a href="https://github.com/reqonn/Rewind"><img src="./assets/rewind-source.svg" height="46" alt="Source code"></a>
+</p>
 
 ### Projects & contributions
 
