@@ -1,6 +1,4 @@
-![reqon](./assets/manga-strip.svg)
-
-I write mostly in **TypeScript** and build tools for Discord and Roblox.
+Hi, i'm reqon i mainly just like developing personal projects i personally use, i write mostly in **TypeScript** and build tools for Discord and Roblox.
 
 ### Rewind
 
