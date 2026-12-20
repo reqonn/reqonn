@@ -4,7 +4,7 @@ I made **Rewind**, and I build tools for Discord and Roblox, mostly in **TypeScr
 
 ### Rewind
 
-<a href="https://github.com/reqonn/Rewind"><img src="./assets/rewind.svg" width="100%" alt="Rewind: clip your games, cut them, share them (Creator)"></a>
+<a href="https://github.com/reqonn/Rewind"><img src="./assets/rewind.svg" width="100%" alt="Rewind: clip your games, cut them, share them"></a>
 
 I'm the creator of **Rewind**, a free game clipping app for Windows. Something great just happened in your game? Press one key and it's saved. Trim it, put clips together in the video editor, and send it to your friends.
 
