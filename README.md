@@ -10,7 +10,7 @@ I'm the creator of **Rewind**, a free game clipping app for Windows. Something g
 
 It's fast, it's written in Rust, and everything stays on your own PC: no account, no ads, no uploads.
 
-<a href="https://github.com/reqonn/Rewind/releases/latest"><img src="./assets/rewind-download.svg" height="46" alt="Download for Windows"></a>&nbsp;&nbsp;<a href="https://github.com/reqonn/Rewind"><img src="./assets/rewind-code.svg" height="46" alt="See the code"></a>
+<a href="https://github.com/reqonn/Rewind/releases/latest"><img src="./assets/rewind-download.svg" height="46" alt="Download for Windows"></a>&nbsp;&nbsp;<a href="https://github.com/reqonn/Rewind"><img src="./assets/rewind-source.svg" height="46" alt="Source code"></a>
 
 ### Projects & contributions
 
