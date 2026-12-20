@@ -4,13 +4,13 @@ I write mostly in **TypeScript** and build tools for Discord and Roblox.
 
 ### Rewind
 
+I'm the creator of **Rewind**, a free game clipping software for Windows. Built for speed written in **Rust**, without losing quality in design.
+
 <a href="https://github.com/reqonn/Rewind"><img src="./assets/rewind.svg" width="100%" alt="Rewind: clip your games, cut them, share them"></a>
 
 <p align="center">
   <a href="https://github.com/reqonn/Rewind/releases/latest"><img src="./assets/rewind-download.svg" height="46" alt="Download for Windows"></a>&nbsp;&nbsp;<a href="https://github.com/reqonn/Rewind"><img src="./assets/rewind-source.svg" height="46" alt="Source code"></a>
 </p>
-
-I'm the creator of **Rewind**, a free game clipping software for Windows. Built for speed written in **Rust**, without losing quality in design.
 
 ### Projects & contributions
 
