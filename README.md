@@ -1,14 +1,16 @@
 ![reqon](./assets/manga-strip.svg)
 
-I write mostly **TypeScript** and build tools for Discord and Roblox.
+I made **Rewind**, and I build tools for Discord and Roblox, mostly in **TypeScript**.
 
 ### Rewind
 
-<a href="https://github.com/reqonn/Rewind"><img src="./assets/rewind.svg" width="100%" alt="Rewind: clip your games, cut them, share them"></a>
+<a href="https://github.com/reqonn/Rewind"><img src="./assets/rewind.svg" width="100%" alt="Rewind: clip your games, cut them, share them (Creator)"></a>
 
-A fast game clipping app for Windows, written in **Rust**. Press one key to save what just happened, cut it in the built-in editor and share it. No account, no ads, no uploads.
+I'm the creator of **Rewind**, a free game clipping app for Windows. Something great just happened in your game? Press one key and it's saved. Trim it, put clips together in the video editor, and send it to your friends.
 
-**[Download](https://github.com/reqonn/Rewind/releases/latest)** · **[Source code](https://github.com/reqonn/Rewind)**
+It's fast, it's written in Rust, and everything stays on your own PC: no account, no ads, no uploads.
+
+<a href="https://github.com/reqonn/Rewind/releases/latest"><img src="./assets/rewind-download.svg" height="46" alt="Download for Windows"></a>&nbsp;&nbsp;<a href="https://github.com/reqonn/Rewind"><img src="./assets/rewind-code.svg" height="46" alt="See the code"></a>
 
 ### Projects & contributions
 
