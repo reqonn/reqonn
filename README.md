@@ -1,8 +1,8 @@
-Hi, i'm reqon i mainly just like developing personal projects i personally use, i write mostly in **TypeScript** and build tools for Discord and Roblox.
+I'm reqon and i mainly just like developing personal projects i personally use, i write mostly in **TypeScript** and build tools for Discord and Roblox.
 
 ### Rewind
 
-I'm the creator of **Rewind**, a free game clipping software for Windows. Built for speed written in **Rust**, without losing quality in design.
+Creator of **Rewind**, a free game clipping software for Windows. Built for speed written in **Rust**, without losing quality in design.
 
 <a href="https://github.com/reqonn/Rewind"><img src="./assets/rewind.svg" width="100%" alt="Rewind: clip your games, cut them, share them"></a>
 
